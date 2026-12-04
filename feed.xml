@@ -7,7 +7,6 @@
     <description>A daily briefing on AI for people who build and secure it: models and labs, AI engineering and agents, and AI security. Two hosts, ten to twelve minutes. Written by Claude (AI) and voiced by Google synthetic voices. It may contain errors. Corrections: aimorning.podcast@proton.me</description>
     <language>en-us</language>
     <atom:link href="https://automaiton.github.io/ai-morning/feed.xml" rel="self" type="application/rss+xml" />
-    <itunes:new-feed-url>https://automaiton.github.io/ai-morning/feed.xml</itunes:new-feed-url>
     <itunes:author>AI Morning</itunes:author>
     <itunes:owner>
       <itunes:name>AI Morning</itunes:name>
