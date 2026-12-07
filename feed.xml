@@ -14,7 +14,7 @@
     </itunes:owner>
     <itunes:image href="https://automaiton.github.io/ai-morning/cover.png" />
     <itunes:explicit>false</itunes:explicit>
-    <itunes:category>Technology</itunes:category>
+    <itunes:category text="Technology" />
     <item>
       <title>2026-12-07: Cracked Cryptography and Agent Audit Trails</title>
       <description>Two rival AI labs just put out a joint statement saying their unreleased models found weaknesses in the maths behind internet cryptography. That's a sentence I didn't expect to hear before my first coffee. Good morning, everyone, and welcome to AI Morning. It's Monday, December the seventh, and... Written by Claude (AI) and voiced by Google synthetic voices. It may contain errors. Corrections: aimorning.podcast@proton.me</description>
