@@ -16,6 +16,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology" />
     <item>
+      <title>2026-12-14: Astra Animates and Agents Film Themselves</title>
+      <description>Morning. It's Monday, December the fourteenth. The coffee's on, the inbox is quiet, and so is the news. I'm Ava. And I'm Andrew. Welcome in, everyone. Good to have you with us for the start of the week. Quick note before we start: AI Morning is written by AI and read by synthetic voices. Which... Written by Claude (AI) and voiced by Google synthetic voices. It may contain errors. Corrections: aimorning.podcast@proton.me</description>
+      <content:encoded>&lt;h3&gt;AI engineering&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://simonwillison.net/2026/Dec/13/shot-scraper-video/"&gt;shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"&gt;GPT-6.3 Astra is a beast at video creation and 3D modeling&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;i&gt;Written by Claude (AI) and voiced by Google synthetic voices. It may contain errors. Corrections: aimorning.podcast@proton.me&lt;/i&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Mon, 14 Dec 2026 06:00:21 -0600</pubDate>
+      <guid isPermaLink="false">ai-morning-2026-12-14</guid>
+      <enclosure url="https://automaiton.github.io/ai-morning/episodes/2026-12-14.mp3" length="2307840" type="audio/mpeg" />
+      <itunes:duration>576</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-13: Bluesky Logins and Sandboxing Agents</title>
       <description>Good morning, everyone! It's Sunday, December the thirteenth, the one day of the week when even the cron jobs seem to be sleeping in. I'm Andrew. And I'm Ava. Welcome to AI Morning. We're so glad you're here with your coffee, your tea, or your half-finished side project. Quick note before we start:... Written by Claude (AI) and voiced by Google synthetic voices. It may contain errors. Corrections: aimorning.podcast@proton.me</description>
       <content:encoded>&lt;h3&gt;AI engineering&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"&gt;Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"&gt;datasette-auth-atproto 0.1&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;i&gt;Written by Claude (AI) and voiced by Google synthetic voices. It may contain errors. Corrections: aimorning.podcast@proton.me&lt;/i&gt;&lt;/p&gt;</content:encoded>
