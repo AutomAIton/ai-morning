@@ -16,6 +16,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology" />
     <item>
+      <title>2026-12-21: Datasette in the Browser and Poisoned Pages</title>
+      <description>Good morning, good people, and welcome to a brand new week! It's Monday, December the twenty-first, the shortest day of the year up north, so we'll keep things bright. I'm Andrew. And I'm Ava. Grab your coffee, find a warm chair, and let's ease into Monday together. Quick note before we start: AI... Written by Claude (AI) and voiced by Google synthetic voices. It may contain errors. Corrections: aimorning.podcast@proton.me</description>
+      <content:encoded>&lt;h3&gt;AI engineering&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"&gt;The Web Component (Datasette Advent Day 20)&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;i&gt;Written by Claude (AI) and voiced by Google synthetic voices. It may contain errors. Corrections: aimorning.podcast@proton.me&lt;/i&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Mon, 21 Dec 2026 06:00:41 -0600</pubDate>
+      <guid isPermaLink="false">ai-morning-2026-12-21</guid>
+      <enclosure url="https://automaiton.github.io/ai-morning/episodes/2026-12-21.mp3" length="2670720" type="audio/mpeg" />
+      <itunes:duration>667</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-20: Fast Kernels and Pinned Packages</title>
       <description>Hello, and good morning. It's Sunday, December the twentieth, five days before the one deadline nobody gets to push back. I'm Andrew. And I'm Ava. Pour something warm, settle in. It's a quiet one today, which suits a Sunday just fine. Quick note before we start: AI Morning is written by AI and read... Written by Claude (AI) and voiced by Google synthetic voices. It may contain errors. Corrections: aimorning.podcast@proton.me</description>
       <content:encoded>&lt;h3&gt;AI engineering&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://simonwillison.net/2026/Dec/19/datasette-io/"&gt;How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"&gt;Quoting Maciej Cegłowski&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://openai.com/index/market-beyond-your-means"&gt;Market beyond your means&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://openai.com/index/faster-inference-with-etched"&gt;From better models to faster inference with Etched&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;i&gt;Written by Claude (AI) and voiced by Google synthetic voices. It may contain errors. Corrections: aimorning.podcast@proton.me&lt;/i&gt;&lt;/p&gt;</content:encoded>
