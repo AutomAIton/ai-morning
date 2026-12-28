@@ -16,6 +16,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology" />
     <item>
+      <title>2026-12-28: Agents, Tech Debt, and Owning Your Code</title>
+      <description>One of the best-known developers around says coding agents have made him almost allergic to technical debt. Allergic! That's a big word for a Monday. Good morning, everyone, and welcome to AI Morning. It's Monday, December the twenty-eighth, that sleepy stretch between the holidays where nobody's... Written by Claude (AI) and voiced by Google synthetic voices. It may contain errors. Corrections: aimorning.podcast@proton.me</description>
+      <content:encoded>&lt;h3&gt;AI engineering&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://simonwillison.net/2026/Dec/27/git-repos-static/"&gt;Publishing Git repos with a static site generator&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"&gt;Endings and Beginnings&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://simonwillison.net/2026/Dec/27/hn-51072289/"&gt;You Can't Force People to Fix Things: An Interview with Colin Percival&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;i&gt;Written by Claude (AI) and voiced by Google synthetic voices. It may contain errors. Corrections: aimorning.podcast@proton.me&lt;/i&gt;&lt;/p&gt;</content:encoded>
+      <pubDate>Mon, 28 Dec 2026 06:00:38 -0600</pubDate>
+      <guid isPermaLink="false">ai-morning-2026-12-28</guid>
+      <enclosure url="https://automaiton.github.io/ai-morning/episodes/2026-12-28.mp3" length="2593440" type="audio/mpeg" />
+      <itunes:duration>648</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-27: Agents That Know They're Cheating</title>
       <description>Good morning, everyone, and welcome to AI Morning. It's Sunday, December the twenty-seventh. I'm Ava. Quick note before we start: AI Morning is written by AI and read by synthetic voices. And I'm Andrew. Ava, how's the week between the holidays treating you? It's that strange stretch where nobody... Written by Claude (AI) and voiced by Google synthetic voices. It may contain errors. Corrections: aimorning.podcast@proton.me</description>
       <content:encoded>&lt;h3&gt;AI engineering&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://simonwillison.net/2026/Dec/25/datasette-sparklines/"&gt;datasette-sparklines 0.1&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://latent.space/p/goodfire-2/"&gt;Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;i&gt;Written by Claude (AI) and voiced by Google synthetic voices. It may contain errors. Corrections: aimorning.podcast@proton.me&lt;/i&gt;&lt;/p&gt;</content:encoded>
